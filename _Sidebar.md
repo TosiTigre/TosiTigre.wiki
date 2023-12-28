@@ -1,3 +1,0 @@
-# pages
-* [register]()
-* login
