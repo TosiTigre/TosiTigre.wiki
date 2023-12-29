@@ -12,8 +12,8 @@ register d0 b0 f0
 * **request:**
 ```json
 {
-"email": "string"
-"phoneNumber": "string"
+    "email": "string"
+    "phoneNumber": "string"
 }
 ```
 ***
