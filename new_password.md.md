@@ -13,7 +13,7 @@ ___
 * **request:**
 ```json
 {
-"password": "string"
+"newPassword": "string"
 "confirmPassword": "string"
 }
 ```
