@@ -12,17 +12,17 @@ ___
 * **request:**
 ```json
 {
-"firstName": "string"
-"lastName": "string"
-"legalEntityName": "string"
-"countryOfIncorporation": "string"
-"registrationNumber": "string"
-"companyAddress": "string"
-"email": "string"
-"phoneNumber": "string"
-"password": "string"
-"AMLAgreementStatus": "boolean" //default false
-"termsPrivacyAgreementStatus": "boolean" //default false
+    "firstName": "string"
+    "lastName": "string"
+    "legalEntityName": "string"
+    "countryOfIncorporation": "string"
+    "registrationNumber": "string"
+    "companyAddress": "string"
+    "email": "string"
+    "phoneNumber": "string"
+    "password": "string"
+    "AMLAgreementStatus": "boolean" //default false
+    "termsPrivacyAgreementStatus": "boolean" //default false
 }
 ```
 ***
